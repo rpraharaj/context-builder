@@ -1,5 +1,8 @@
 # context-builder
 
+See a [small Python CLI example](docs/example-python-cli.md) with a command you can run, a cited flow map, and a deployment detail left explicitly unknown.
+
+
 **Stop coding agents from inventing your repo.**
 
 A portable skill pack that compiles **verified, layered context** for an existing codebase — from inside the AI coding tool your team already uses. Output is plain files (`AGENTS.md`, `.context/`) that Cursor, Claude Code, Codex, Copilot, Grok, and anything else that reads project rules can load.
