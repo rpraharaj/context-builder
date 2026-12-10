@@ -1,4 +1,4 @@
-# context-builder
+# Context Builder: Codebase Maps and AGENTS.md
 
 See a [small Python CLI example](docs/example-python-cli.md) with a command you can run, a cited flow map, and a deployment detail left explicitly unknown.
 
